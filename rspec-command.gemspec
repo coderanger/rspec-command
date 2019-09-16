@@ -26,7 +26,7 @@ Gem::Specification.new do |spec|
   spec.description = 'An RSpec helper module for testing command-line tools.'
   spec.summary = spec.description
   spec.homepage = 'https://github.com/coderanger/rspec-command'
-  spec.license = 'Apache 2.0'
+  spec.license = 'Apache-2.0'
 
   spec.files = `git ls-files`.split($/)
   spec.executables = spec.files.grep(%r{^bin/}) { |f| File.basename(f) }
@@ -35,7 +35,7 @@ Gem::Specification.new do |spec|
 
   spec.add_dependency 'rspec', '~> 3.2'
   spec.add_dependency 'rspec-its', '~> 1.2'
-  spec.add_dependency 'mixlib-shellout', '~> 2.0'
+  spec.add_dependency 'mixlib-shellout', '>= 2.0', '< 4.0'
 
   spec.add_development_dependency 'rake', '~> 10.4'
   spec.add_development_dependency 'fuubar', '~> 2.0'
